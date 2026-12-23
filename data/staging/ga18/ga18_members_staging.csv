@@ -1,0 +1,173 @@
+chamber,district,district_note,name_as_listed,is_replacement_name,footnote_refs,footnote_text,role_note,match_method,candidate_person_ids,candidate_names,person_id_decision,decision_basis,proposed_action
+House of Representatives,Abbeville District,,Joseph Black,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Abbeville District,,John Caldwell Calhoun,0,,,,surname_first,272,John C. Calhoun,272,DB name is an abbreviation of the listed name (name-match only),load
+House of Representatives,Abbeville District,,Peter Gilbert,0,,,,none,,,NEW,no candidate,load
+House of Representatives,All Saints Parish,in the Horry District & Georgetown District,Robert Withers,0,,,,surname_first,388,Robert Francis Withers,388,DB name is an abbreviation of the listed name (name-match only),load
+House of Representatives,Barnwell District,,Lewis Malone Ayer,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Barnwell District,,Joseph Bellinger,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Barnwell District,,James Overstreet,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Chester District,,Hezekiah Donald,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Chester District,,George Gill,0,,,,exact_name,1325,George Gill,1325,"exact name, single candidate (name-match only)",load
+House of Representatives,Chesterfield District,,"John DeWitt, Jr.",0,,,,none,,,NEW,no candidate,load
+House of Representatives,Chesterfield District,,Alexander McQueen,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Christ Church Parish,in the Charleston District,Theodore Gaillard,0,"1,**","Theodore Gaillard was elected Speaker of the House. He was later elected as a Justice of the SC Equity Court on 12/16/1808, and gave up his seat in the House. Joseph Alston was then elected as Speaker of the House on 11/28/1809. Richard Gantt was elected as Clerk. (1) Elected to the SC Senate to replace Joseph Calhoun, who was elected to the U.S. House of Representatives.",Speaker of the House 1808,none,,,NEW,no candidate,load
+House of Representatives,Christ Church Parish,in the Charleston District,Thomas Hunt,1,2,"(2) Elected to replace Nathan Lipscomb, qualified on 12/17/1807.",,none,,,NEW,no candidate,load
+House of Representatives,Christ Church Parish,,Anthony Vanderhorst Toomer,0,,,,surname_first,1414,Anthony V. Toomer,1414,DB name is an abbreviation of the listed name (name-match only),load
+House of Representatives,Christ Church Parish,,John R. Witherspoon,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Claremont District,in the Sumter District,Reuben Long,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Claremont District,,John Smythe Richardson,0,,,,surname_first,295;303,John Peter Richardson ; John Smyth Richardson,303,DB name is an abbreviation of the listed name (name-match only),load
+House of Representatives,Clarendon District,in the Sumter District,Matthew James,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Clarendon District,,John Peter Richardson,0,,,,exact_name,295,John Peter Richardson,295,"exact name, single candidate (name-match only)",load
+House of Representatives,Darlington District,,James Russell,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Darlington District,,Moses Sanders,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Edgefield District,,Sampson Butler,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Edgefield District,,"Richard Johnson, Jr.",0,,,,none,,,NEW,no candidate,load
+House of Representatives,Edgefield District,,William Robertson,0,,,,exact_name,1260,William Robertson,NEW,DB William Robertson is the Beaufort attorney; the 1808 member sat for Edgefield,load
+House of Representatives,Fairfield District,,Samuel Johnston,0,3,"(3) Elected in the general election of 1808, but deemed ineligible since he had not been a SC resident for three years prior to the election. Re-elected in a special election in 1809, qualified on 11/28/1809.",,none,,,NEW,no candidate,load
+House of Representatives,Fairfield District,,William Strother,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Georgetown District,"aka Prince George's, Winyah Parish",Joseph Alston,0,**,"Theodore Gaillard was elected Speaker of the House. He was later elected as a Justice of the SC Equity Court on 12/16/1808, and gave up his seat in the House. Joseph Alston was then elected as Speaker of the House on 11/28/1809. Richard Gantt was elected as Clerk.",Speaker of the House from 28 Nov 1809,none,,,NEW,no candidate,load
+House of Representatives,Georgetown District,,Joseph Blyth,0,,,,surname_first,1034,Jo Blyth,NEW,candidate(s) not clearly the same person; kept separate (merge later if confirmed),load
+House of Representatives,Georgetown District,,Benjamin Huger,0,,,,surname_first,708,Ben Huger,NEW,candidate(s) not clearly the same person; kept separate (merge later if confirmed),load
+House of Representatives,Greenville District,,Philemon Bradford,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Greenville District,,Thomas Edwards,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Horry District,,William Henry Grice,0,"4,5","(4) Election protested and was declared null and void, promulgating a special election. (5) Re-elected in a special election, qualified on 11/29/1809.",,none,,,NEW,no candidate,load
+House of Representatives,Horry District,,Thomas Fearwell,0,4,"(4) Election protested and was declared null and void, promulgating a special election.",,none,,,NEW,no candidate,exclude: elected but did not serve
+House of Representatives,Horry District,,Thomas Rothmaler Mitchell,1,6,"(6) Elected in a special election, qualified on 11/29/1809.",,surname_first,1432,Thomas Mitchell,1432,DB name is an abbreviation of the listed name (name-match only),load
+House of Representatives,Kershaw District,,Reuben Arthur,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Kershaw District,,James Chestnut,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Lancaster District,,Samuel Dunlap,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Lancaster District,,James Massey,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Laurens District,,John Archer Elmore,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Laurens District,,Robert Hutchinson,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Laurens District,,Robert Word,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Lexington District,,John Pearson Bond,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Lexington District,,Abraham Geiger,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Lexington District,,John W. Lee,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Marion District,,John Gibson,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Marion District,,Thomas Harlee,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Marlboro District,,Thomas Evans,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Marlboro District,,John Rogers,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Newberry District,,James Dyson,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Newberry District,,Samuel E. Kenner,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Newberry District,,James McKibben,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Orange Parish,in the Orangeburg District,Jacob Wannamaker,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Orange Parish,,Henry Dana Ward,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Pendleton District,,Samuel Barr,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Pendleton District,,John Brown,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Pendleton District,,Samuel Taylor,0,,,,surname_first,1413,Samuel S. Taylor,1413,DB name is an abbreviation of the listed name (name-match only),load
+House of Representatives,Prince William's Parish,in the Beaufort District,James E. McPherson,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Prince William's Parish,,James Miles,0,7,"(7) James Miles died on April 3, 1809.",,none,,,NEW,no candidate,load
+House of Representatives,Prince William's Parish,,Edward C. Fitzgerald,1,8,"(8) Elected to replace James Miles, qualified on 11/29/1809.",,none,,,NEW,no candidate,load
+House of Representatives,Prince William's Parish,,John Ulmer,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Richland District,,John Joel Chappell,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Richland District,,James Goodwin,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Andrew's Parish,in the Colleton District,William Izard Bull,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Andrew's Parish,,Daniel Elliott Huger,0,,,,exact_name,94,Daniel Elliott Huger,94,"exact name, single candidate (name-match only)",load
+House of Representatives,St. Andrew's Parish,,Benjamin Dart Roper,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Bartholomew's Parish,in the Colleton District,Francis Beaty Fishburne,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Bartholomew's Parish,,Paul Hamilton,0,9,"(9) Appointed as Secretary of the Navy by President James Madison on March 7, 1809.",,none,,,NEW,no candidate,load
+House of Representatives,St. Bartholomew's Parish,,Isham Walker,1,10,"(10) Elected to replace Paul Hamilton, qualified on 11/28/1809.",,none,,,NEW,no candidate,load
+House of Representatives,St. Bartholomew's Parish,,Richard Singleton,0,,,,exact_name,379,Richard Singleton,379,"exact name, single candidate (name-match only)",load
+House of Representatives,"St. George's, Dorchester Parish",in the Colleton District,James Preston Appleby,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. George's, Dorchester Parish",,"Joseph Koger, Jr.",0,,,,exact_name,1346,"Joseph Koger, Jr.",1346,"exact name, single candidate (name-match only)",load
+House of Representatives,"St. George's, Dorchester Parish",,Abraham Rumph,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Helena's Parish,in the Beaufort District,Charles Johnson Colcock,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Helena's Parish,,James Fripp,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Helena's Parish,,Daniel Jenkins,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. James, Goose Creek Parish",in the Charleston District,John Bowen,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. James, Goose Creek Parish",,Charles Glover,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. James, Goose Creek Parish",,Benjamin Paul Williams,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. James, Santee Parish",in the Charleston District,Philip Tidyman,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. James, Santee Parish",,Richard Withers Vanderhorst,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. James, Santee Parish",,William Henry Wells,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. John's, Berkeley Parish",in the Charleston District,Robert McKelvey,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. John's, Berkeley Parish",,Stephen Ravenel,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. John's, Berkeley Parish",,James Richbourg,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. John's, Colleton Parish",in the Colleton District,Benjamin Bailey,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. John's, Colleton Parish",,Joseph Jenkins,0,,,,none,,,NEW,no candidate,load
+House of Representatives,"St. John's, Colleton Parish",,James LaRoche,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Luke's Parish,in the Beaufort District,Josiah William Allston,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Luke's Parish,,Richard Cole,0,11,"(11) Elected in the general election of 1808, but no evidence that he qualified or actually served.",,none,,,NEW,no candidate,exclude: elected but did not serve
+House of Representatives,St. Luke's Parish,,Stephen Royer Proctor,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Matthew's Parish,in the Orangeburg District,James MisCampbell,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Matthew's Parish,,"Edward Richardson, Jr.",0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Paul's Parish,in the Colleton District,Henry William DeSaussure,0,12,"(12) Elected as a Justice of the SC Equity Court on 12/16/1808, had to give up his seat in the House.",,exact_name,1452,Henry William DeSaussure,1452,"exact name, single candidate (name-match only)",load
+House of Representatives,St. Paul's Parish,in the Colleton District,John Ramsay,1,13,"(13) Elected to replace Henry William DeSaussure, qualified on 12/4/1809.",,exact_name,1394,John Ramsay,1394,"exact name, single candidate (name-match only)",load
+House of Representatives,St. Paul's Parish,,Joseph Fickling,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Paul's Parish,,Thomas Wilson,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Peter's Parish,in the Beaufort District,William F. Cheney,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Peter's Parish,,John Seth Maner,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Peter's Parish,,Benjamin Thompson,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,in the Charleston District,"Thomas Bennett, Jr.",0,,,,exact_name,1430,Thomas Bennett,NEW,"Thomas Bennett (DB) kept separate from 'Thomas Bennett, Jr.' by the historian",load
+House of Representatives,St. Philip's & St. Michael's Parish,,William Clement,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,Langdon Cheves,0,14,"(14) Elected as SC Attorney General on 12/8/1808, had to give up his seat in the House.",,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,William Turpin,1,15,"(15) Elected to replace Langdon Cheves, qualified on 11/28/1809.",,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,Peter Freneau,0,16,"(16) Appointed as Commissioner of Loans in SC by President James Madison, resigned after the first session.",,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,Bartholomew Carroll,1,17,"(17) Elected to replace Peter Freneau, qualified on 11/28/1809.",,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,John Geddes,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,"John Horlbeck, Jr.",0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,"John Johnson, Jr.",0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,William Lee,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,Thomas Lehre,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,Henry Middleton,0,,,,exact_name,1068,Henry Middleton,1068,"exact name, single candidate (name-match only)",load
+House of Representatives,St. Philip's & St. Michael's Parish,,Philip Moser,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,James Reid Pringle,0,,,,surname_first,691,James R. Pringle,691,DB name is an abbreviation of the listed name (name-match only),load
+House of Representatives,St. Philip's & St. Michael's Parish,,William Rouse,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,O'Brien Smith,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Philip's & St. Michael's Parish,,Joseph Veree,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Stephen's Parish,in the Charleston District,"Samuel DuBose, Jr.",0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Stephen's Parish,,William DuBose,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Stephen's Parish,,Samuel Porcher,0,,,,exact_name,1388,Samuel Porcher,1388,"exact name, single candidate (name-match only)",load
+House of Representatives,St. Thomas's & St. Dennis's Parish,in the Charleston District,Thomas Ashby,0,,,,none,,,NEW,no candidate,load
+House of Representatives,St. Thomas's & St. Dennis's Parish,,Nathaniel Heyward,0,,,,exact_name,347,Nathaniel Heyward,347,"exact name, single candidate (name-match only)",load
+House of Representatives,St. Thomas's & St. Dennis's Parish,,Peter Lesesne,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Spartanburg District,,William Lancaster,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Spartanburg District,,Andrew Barry Moore,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Union District,,Joseph Gist,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Union District,,Bernard Glenn,0,,,,none,,,NEW,no candidate,load
+House of Representatives,Williamsburg District,,"John Dozier, Jr.",0,,,,none,,,NEW,no candidate,load
+House of Representatives,Williamsburg District,,Robert L. Witherspoon,0,,,,none,,,NEW,no candidate,load
+House of Representatives,York District,,James Duff,0,,,,none,,,NEW,no candidate,load
+House of Representatives,York District,,John McClennahan,0,,,,none,,,NEW,no candidate,load
+House of Representatives,York District,,William Pettus,0,18,"(18) Elected in the general election of 1808, but was deemed ineligible, promulgating a special election.",,none,,,NEW,no candidate,exclude: elected but did not serve
+House of Representatives,York District,,Thomas Robertson,1,19,"(19) Elected to replace William Pettus, qualified on 11/28/1809.",,none,,,NEW,no candidate,load
+Senate,Abbeville District,,Nathan Smith Lipscomb,0,,,,none,,,NEW,no candidate,load
+Senate,All Saints Parish,,Paul Michau,0,,,,none,,,NEW,no candidate,load
+Senate,Barnwell District,,Darling Peeples,0,,,,none,,,NEW,no candidate,load
+Senate,Christ Church Parish,,James Hibben,0,,,,none,,,NEW,no candidate,load
+Senate,Clarendon & Claremont District,,James Burchill Richardson,0,,,,none,,,NEW,no candidate,load
+Senate,Edgefield District,,Samuel Mays,0,,,,none,,,NEW,no candidate,load
+Senate,"Fairfield, Chester, & Richland Districts",,John Pearson,0,,,,none,,,NEW,no candidate,load
+Senate,Georgetown District & Williamsburg District,,James Campbell,0,,,,surname_first,211,James B. Campbell,211,DB name is an abbreviation of the listed name (name-match only),load
+Senate,Greenville District,,James Kilgore,0,,,,none,,,NEW,no candidate,load
+Senate,Horry & Marion Districts,,Leonard Dozier,0,,,,exact_name,1307,Leonard Dozier,1307,"exact name, single candidate (name-match only)",load
+Senate,Lancaster & Kershaw Districts,,Robert D. Montgomery,0,,,,none,,,NEW,no candidate,load
+Senate,Laurens District,,Starling Tucker,0,,,,exact_name,1267,Starling Tucker,1267,"exact name, single candidate (name-match only)",load
+Senate,Lexington District,,John Thomas,0,,,,none,,,NEW,no candidate,load
+Senate,"Marlboro, Chesterfield, & Darlington Districts",,Hugh Lide,0,,,,none,,,NEW,no candidate,load
+Senate,"Marlboro, Chesterfield, & Darlington Districts",,William Zimmerman,0,,,,none,,,NEW,no candidate,load
+Senate,Newberry District,,John McMorries,0,,,,none,,,NEW,no candidate,load
+Senate,Pendleton District,,John Wilson,0,,,,none,,,NEW,no candidate,load
+Senate,Prince William's Parish,,Berkeley Ferguson,0,,,,none,,,NEW,no candidate,load
+Senate,St. Andrew's Parish,,Elias Lynch Horry,0,,,,none,,,NEW,no candidate,load
+Senate,St. Bartholomew's Parish,,William Cotesworth Pinckney,0,,,,surname_first,521,William C. Pinckney,521,DB name is an abbreviation of the listed name (name-match only),load
+Senate,"St. George's, Dorchester Parish",,Mathias Hutchinson,0,,,,none,,,NEW,no candidate,load
+Senate,St. Helena's Parish,,Stephen Elliott,0,,,,exact_name,415,Stephen Elliott,415,"exact name, single candidate (name-match only)",load
+Senate,"St. James, Goose Creek Parish",,William Witherspoon,0,,,,none,,,NEW,no candidate,load
+Senate,"St. James, Santee Parish",,Samuel Warren,0,***,Samuel Warren was elected President of the Senate. Benjamin H. Saxon was elected as Clerk.,President of the Senate,none,,,NEW,no candidate,load
+Senate,"St. John's, Berkeley Parish",,Theodore Gourdin,0,,,,none,,,NEW,no candidate,load
+Senate,"St. John's, Colleton Parish",,John Ward,0,,,,none,,,NEW,no candidate,load
+Senate,St. Luke's Parish,,Samuel Fickling,0,,,,none,,,NEW,no candidate,load
+Senate,St. Matthew's Parish & Orange Parish,,Benjamin Hart,0,,,,none,,,NEW,no candidate,load
+Senate,St. Paul's Parish,,William Boone Mitchell,0,,,,none,,,NEW,no candidate,load
+Senate,St. Peter's Parish,,William McKenzie,0,,,,none,,,NEW,no candidate,load
+Senate,St. Philip's & St. Michael's Parish,,John Blake,0,,,,none,,,NEW,no candidate,load
+Senate,St. Philip's & St. Michael's Parish,,John Drayton,0,20,"(20) Elected Governor of South Carolina on December 7, 1808.",,none,,,NEW,no candidate,load
+Senate,St. Philip's & St. Michael's Parish,,James Kennedy,1,21,"(21) Elected to replace John Drayton, qualified on 11/29/1809.",,none,,,NEW,no candidate,load
+Senate,St. Stephen's Parish,,"Philip Porcher, Jr.",0,,,,exact_name,1122,Philip J. Porcher,NEW,"Philip J. Porcher (DB) kept separate from 'Philip Porcher, Jr.' by the historian",load
+Senate,St. Thomas's & St. Dennis's Parish,,Ezekiel Pickens,0,,,,none,,,NEW,no candidate,load
+Senate,Spartanburg District,,Isham Foster,0,,,,none,,,NEW,no candidate,load
+Senate,Union District,,Thomas B. Hunt,0,,,,none,,,NEW,no candidate,load
+Senate,York District,,James Mitchell,0,,,,none,,,NEW,no candidate,load
+House of Representatives,(officer),,Richard Gantt,0,,,Clerk,none,,,NEW,no candidate,load
+Senate,(officer),,Benjamin H. Saxon,0,,,Clerk,none,,,NEW,no candidate,load

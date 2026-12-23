@@ -271,3 +271,36 @@ Hand-code James Hamilton, Jr. (person_id 832) as the canonical Nullifier counter
 ### Next
 - Hayne, Calhoun, McDuffie position rows (their relchars to Hamilton already exist; positions are still missing).
 - Phase 3 column drops.
+
+---
+
+## 2026-12-23 — 18th General Assembly (1808–1809) roster
+
+### Goal
+Chapter 1 (SC before 1824): a dated roster of SC's legislators in 1808–09, seated in standing House and Senate organizations rather than a year-specific org.
+
+### Inputs
+- Carolana roster page (secondary web compilation by J. D. Lewis; no sources cited) → `data/staging/ga18/ga18_carolana.html`
+- `scripts/build_ga18_staging.py` → `data/staging/ga18/ga18_members_staging.csv` (172 rows; person_id_decision rules: exact name or abbreviated-middle-name match → link, else NEW; Bennett Jr., Porcher Jr., Robertson kept separate by the historian)
+- `scripts/load_ga18.py` (re-runnable)
+
+### Pre-change backup
+- `unionism.db.bak_pre_ga18_20261223_042337`
+
+### Changes
+- sources: +1 (source_id 30, Carolana page)
+- organizations: +1 (id 15, South Carolina Senate); House reuses org 11
+- people: +147 new; 22 matched to existing people
+- person_organization: +169 (130 House, 39 Senate; role = seat; terms 1808–1809 or exact dates from the page's footnotes)
+- person_sources: +169
+- Excluded (elected, did not serve per page): Thomas Fearwell, Richard Cole, William Pettus
+
+### Checks / results
+- Active memberships in orgs 11+15: 1807 = 0, 1808 = 158, 1809 = 164, 1810 = 0
+- No duplicate memberships. `PRAGMA foreign_key_check` reports one pre-existing issue (person_place_residence row 2), present in the pre-load backup.
+- Page anomaly kept verbatim: footnote (1)/(2) on Gaillard/Hunt (Hunt "replaces Nathan Lipscomb, qualified 12/17/1807"); Hunt's start set to 1809.
+
+### Next
+- Enrich the linked House members from Bailey, *Biographical Directory of the SC House of Representatives*, vol. 4 (source 24) with page citations.
+- Org 11 membership for Huger (id 1755) has start 1830 and no end; consider closing it.
+- The shared-membership layer will draw ~160-person cliques for 1808/1809; consider turning it off by default or capping it.
