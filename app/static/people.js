@@ -1154,6 +1154,9 @@ filterConnected.addEventListener('change', renderList);
     populateSourceSelects();
     populatePositionEventSelect();
     setStatus(`Ready. ${people.length} people loaded.`, 'ok');
+    // Deep link from other pages: /people?person=<id>
+    const linked = Number(new URLSearchParams(window.location.search).get('person'));
+    if (Number.isInteger(linked) && linked > 0) await selectPerson(linked);
   } catch (e) {
     setStatus(`Init failed: ${e.message}`, 'err');
   }
